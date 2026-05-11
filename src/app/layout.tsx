@@ -24,11 +24,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+     <html lang="en">
+      <head>
+        <link
+          rel="apple-touch-icon"
+          href="/icons/icon-192.png"
+        />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
