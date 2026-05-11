@@ -1,0 +1,9 @@
+{
+  "name": "pwa-application",
+  "description": "this is pwa website",
+  "short-_name": "pwa",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
